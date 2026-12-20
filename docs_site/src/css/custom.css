@@ -1,0 +1,34 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+:root {
+  /* PyTorch-inspired Fiery Orange/Red */
+  --ifm-color-primary: #ee4c2c;
+  --ifm-color-primary-dark: #d64427;
+  --ifm-color-primary-darker: #ca4025;
+  --ifm-color-primary-darkest: #a7351f;
+  --ifm-color-primary-light: #f05e41;
+  --ifm-color-primary-lighter: #f1674c;
+  --ifm-color-primary-lightest: #f4826b;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* For dark mode */
+[data-theme='dark'] {
+  --ifm-color-primary: #ff6040;
+  --ifm-color-primary-dark: #e6563a;
+  --ifm-color-primary-darker: #d95236;
+  --ifm-color-primary-darkest: #b3432c;
+  --ifm-color-primary-light: #ff7053;
+  --ifm-color-primary-lighter: #ff785c;
+  --ifm-color-primary-lightest: #ff9079;
+  --docusaurus-highlighted-code-line-bg: rgba(255, 255, 255, 0.1);
+}
+
+.navbar__logo {
+  height: 50px !important; /* The !important tag forces Infima to ignore its hidden 32px rule */
+}
